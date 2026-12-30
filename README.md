@@ -192,7 +192,9 @@ In particular, further clarification is needed regarding:
 - How the derivative connects mathematical models with economic applications.
 
 The objective is to develop conceptual understanding before progressing toward more advanced differentiation techniques.
+## Progress
 
+- [Week 01 — Mathematical Foundations](01_Mathematical_Foundations/Week_01/README.md)
 
 ---
 
