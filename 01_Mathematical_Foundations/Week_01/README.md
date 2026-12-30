@@ -136,4 +136,4 @@ The photographs are unedited apart from rotation.
 
 ## Next Week
 
-- Practise the distributive property.
+- Practise derivate rules.
