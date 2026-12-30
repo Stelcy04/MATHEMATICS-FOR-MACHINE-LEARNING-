@@ -114,6 +114,3 @@ The photographs are unedited apart from rotation.
 - Began applying basic differentiation rules.
 - Visualized a tangent line and approximated a derivative in Python.
 
-## Next Week
-
-- Practise the distributive property.
