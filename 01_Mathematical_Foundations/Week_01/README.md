@@ -44,7 +44,7 @@ First week of building the mathematical foundations for Machine Learning: algebr
 | SciPy | 1.18.1 |
 | Statsmodels | 0.15.0 |
 | Scikit-learn | 1.9.1 |
-| Matplotlib | version not recorded |
+| Matplotlib | 3.11.2 |
 
 NumPy and Matplotlib were used for the visualization; the other libraries were imported to verify the installation.
 
