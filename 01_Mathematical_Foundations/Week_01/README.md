@@ -30,6 +30,7 @@ First week of building the mathematical foundations for Machine Learning: algebr
 |-------|----------|
 | [Factorization](Algebra/factorization.md) | Difference of squares, sum and difference of cubes, fourth powers, binomial expansion |
 | [Definition of the derivative](Calculus/derivative_definition.md) | Slope, tangent line, limit definition, worked examples |
+| [Study log, January 1, 2027](Calculus/study_log_2027-01-01.md) | Sum, difference and product rules |
 | [Differentiation rules](Calculus/differentiation_rules.md) | Constant, identity, power, constant multiple, linearity |
 
 ## Computing Environment
@@ -44,7 +45,7 @@ First week of building the mathematical foundations for Machine Learning: algebr
 | SciPy | 1.18.1 |
 | Statsmodels | 0.15.0 |
 | Scikit-learn | 1.9.1 |
-| Matplotlib | 3.11.2 |
+| Matplotlib | version not recorded |
 
 NumPy and Matplotlib were used for the visualization; the other libraries were imported to verify the installation.
 
@@ -136,4 +137,5 @@ The photographs are unedited apart from rotation.
 
 ## Next Week
 
-- Practise derivate rules.
+- Practise the distributive property.
+- Practise the product rule and consolidate its proof from the limit definition.
